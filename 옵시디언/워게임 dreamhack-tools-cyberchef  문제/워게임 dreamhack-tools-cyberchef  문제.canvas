@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"17cbde125ecee1ec","type":"text","text":"1.문제 파일을 받아줍니다","x":-620,"y":227,"width":250,"height":60},
+		{"id":"0f2a79e915223e38","type":"file","file":"워게임 dreamhack-tools-cyberchef  문제/1.png","x":-695,"y":320,"width":398,"height":102},
+		{"id":"a8785efd1b6fcf1f","type":"text","text":"2. [https://tools.dreamhack.games/cyberchef](https://tools.dreamhack.games/cyberchef) 들어가면 이런 화면이 뜹니다","x":-180,"y":200,"width":320,"height":93},
+		{"id":"68119a6c9f7fe51b","type":"file","file":"워게임 dreamhack-tools-cyberchef  문제/2 1.png","x":-252,"y":371,"width":394,"height":196},
+		{"id":"4ebe65789037334c","type":"text","text":"3.이제 문제파일을 봅니다\n문제내용은 아래내용처럼 뜹니다 ","x":267,"y":220,"width":293,"height":73},
+		{"id":"cd022bbd52ae365c","type":"file","file":"워게임 dreamhack-tools-cyberchef  문제/3.png","x":192,"y":370,"width":399,"height":197},
+		{"id":"6f1b2e20a962210f","type":"file","file":"워게임 dreamhack-tools-cyberchef  문제/332.png","x":192,"y":620,"width":397,"height":57},
+		{"id":"c5b755424b2aa6b7","type":"text","text":"여기서, INPUT에 EUg5MJAyYJ9fYJ5iMKqio29iVK1VL2WlnTM0o3AyL2Elq3q3qlRu 문자열을 넣고, 이를 복호화 하기 위한 과정을 수행해봅니다.\n\n힌트에 Rail Fence → Base64 → ROT13로 되어있다고 하니, 반대로 복호화는 ROT 13 -> BASE64 -> RAIL FENCE로 수행해줍니다.","x":794,"y":257,"width":346,"height":243},
+		{"id":"a69d536e223afe16","type":"file","file":"워게임 dreamhack-tools-cyberchef  문제/4.png","x":727,"y":620,"width":400,"height":222},
+		{"id":"0f7e864ddb8f10ae","type":"text","text":"아래와 같이 output으로 flag가 나오는 것을 확인할 수 있습니다","x":731,"y":900,"width":393,"height":61}
+	],
+	"edges":[
+		{"id":"fb22f15bb42551bb","fromNode":"17cbde125ecee1ec","fromSide":"bottom","toNode":"0f2a79e915223e38","toSide":"top"},
+		{"id":"b6f99b46409c4f8a","fromNode":"17cbde125ecee1ec","fromSide":"right","toNode":"a8785efd1b6fcf1f","toSide":"left"},
+		{"id":"b8b2f0bb68a756c0","fromNode":"a8785efd1b6fcf1f","fromSide":"right","toNode":"4ebe65789037334c","toSide":"left"},
+		{"id":"b7f175c13bb7a7ba","fromNode":"4ebe65789037334c","fromSide":"bottom","toNode":"cd022bbd52ae365c","toSide":"top"},
+		{"id":"ea6eba49dbdba3c3","fromNode":"cd022bbd52ae365c","fromSide":"bottom","toNode":"6f1b2e20a962210f","toSide":"top"},
+		{"id":"23f59eb419dcbff6","fromNode":"cd022bbd52ae365c","fromSide":"right","toNode":"c5b755424b2aa6b7","toSide":"left"},
+		{"id":"f6f89cea165448e3","fromNode":"c5b755424b2aa6b7","fromSide":"bottom","toNode":"a69d536e223afe16","toSide":"top"},
+		{"id":"a3c606a2ad9db8c9","fromNode":"a69d536e223afe16","fromSide":"bottom","toNode":"0f7e864ddb8f10ae","toSide":"top"},
+		{"id":"933e34ee57f9179b","fromNode":"a8785efd1b6fcf1f","fromSide":"bottom","toNode":"68119a6c9f7fe51b","toSide":"top"}
+	]
+}

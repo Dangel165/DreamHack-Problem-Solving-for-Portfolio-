@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "ee0d1d158dc5e1b0",
+    "type": "split",
+    "children": [
+      {
+        "id": "78c3bfe9d9a04fa3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "11dd9eebc440d82d",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "워게임 baby-linux 문제 풀이/baby-linux 문제 풀이.canvas",
+                "viewState": {
+                  "x": 3393.907225374064,
+                  "y": 269.4318280651977,
+                  "zoom": -0.3333333333333334
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "baby-linux 문제 풀이"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "413748d12695c287",
+    "type": "split",
+    "children": [
+      {
+        "id": "4e399b5999409712",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "187f63f06849d2b2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "628cbfc32f436cc3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "af7998e366b5f20c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fa6f00c725c1bdc3",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f7e6faa22caf2fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ccad11e7e57d184f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "무제.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "무제 의 백링크"
+            }
+          },
+          {
+            "id": "f5d071a3ea0948b0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "무제.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "무제 의 나가는 링크"
+            }
+          },
+          {
+            "id": "8e9f511a477eda71",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "43dee7ea1d9b6932",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "3bceb600bfdc3751",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "무제.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "무제 의 개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "11dd9eebc440d82d",
+  "lastOpenFiles": [
+    "워게임 baby-linux 문제 풀이/host8.dreamhack.games_9732 - Chrome 2025-11-24 오후 9_29_36.png",
+    "워게임 baby-linux 문제 풀이/app.py - Visual Studio Code 2025-11-24 오후 11_31_30.png",
+    "워게임 baby-linux 문제 풀이/app.py - Visual Studio Code 2025-11-24 오후 11_27_19.png",
+    "워게임 baby-linux 문제 풀이/host8.dreamhack.games_9732 - Chrome 2025-11-24 오후 9_26_09.png",
+    "워게임 baby-linux 문제 풀이/host8.dreamhack.games_9732 - Chrome 2025-11-24 오후 9_23_41.png",
+    "워게임 baby-linux 문제 풀이/baby rust _ 워게임 _ Dreamhack - Chrome 2025-11-24 오후 9_22_49.png",
+    "워게임 baby-linux 문제 풀이/12121.png",
+    "워게임 dreamhack-tools-cyberchef  문제/워게임 dreamhack-tools-cyberchef  문제.canvas",
+    "워게임 baby-linux 문제 풀이/baby-linux 문제 풀이.canvas",
+    "워게임 baby-linux 문제 풀이",
+    "워게임 dreamhack-tools-cyberchef  문제/2.png",
+    "워게임 dreamhack-tools-cyberchef  문제/1.png",
+    "워게임 dreamhack-tools-cyberchef  문제/2121.png",
+    "워게임/무제.md",
+    "무제.md",
+    "워게임 dreamhack-tools-cyberchef  문제/332.png",
+    "2025-11-24.md",
+    "무제.canvas",
+    "워게임",
+    "워게임 dreamhack-tools-cyberchef  문제",
+    "무제 1.canvas",
+    "무제 1.base",
+    "무제.base",
+    "내 해킹방법.md",
+    "create a link.md",
+    "환영합니다!.md"
+  ]
+}
