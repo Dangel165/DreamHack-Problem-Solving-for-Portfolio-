@@ -13,15 +13,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "워게임 baby-linux 문제 풀이/baby-linux 문제 풀이.canvas",
+                "file": "워게임 phpreg 문제 풀이/phpreg.canvas",
                 "viewState": {
-                  "x": 3393.907225374064,
-                  "y": 269.4318280651977,
-                  "zoom": -0.3333333333333334
+                  "x": 3601.555681447941,
+                  "y": 703.4018932217608,
+                  "zoom": -0.9527121200618156
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "baby-linux 문제 풀이"
+              "title": "phpreg"
             }
           }
         ]
@@ -177,6 +177,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:빠른 전환기 열기": false,
       "graph:그래프 뷰 열기": false,
       "canvas:새 캔버스 만들기": false,
@@ -188,25 +189,29 @@
   },
   "active": "11dd9eebc440d82d",
   "lastOpenFiles": [
-    "워게임 baby-linux 문제 풀이/host8.dreamhack.games_9732 - Chrome 2025-11-24 오후 9_29_36.png",
-    "워게임 baby-linux 문제 풀이/app.py - Visual Studio Code 2025-11-24 오후 11_31_30.png",
-    "워게임 baby-linux 문제 풀이/app.py - Visual Studio Code 2025-11-24 오후 11_27_19.png",
-    "워게임 baby-linux 문제 풀이/host8.dreamhack.games_9732 - Chrome 2025-11-24 오후 9_26_09.png",
-    "워게임 baby-linux 문제 풀이/host8.dreamhack.games_9732 - Chrome 2025-11-24 오후 9_23_41.png",
-    "워게임 baby-linux 문제 풀이/baby rust _ 워게임 _ Dreamhack - Chrome 2025-11-24 오후 9_22_49.png",
-    "워게임 baby-linux 문제 풀이/12121.png",
+    "워게임 phpreg 문제 풀이/phpreg _ 워게임 _ Dreamhack - Chrome 2025-11-24 오후 9_36_15.png",
+    "워게임 phpreg 문제 풀이/step2.php - Visual Studio Code 2025-11-25 오후 5_41_37.png",
     "워게임 dreamhack-tools-cyberchef  문제/워게임 dreamhack-tools-cyberchef  문제.canvas",
     "워게임 baby-linux 문제 풀이/baby-linux 문제 풀이.canvas",
+    "워게임  XSS-1 문제 풀이/XSS 문제 풀이.canvas",
+    "워게임  XSS-1 문제 풀이/321 1.png",
+    "워게임  XSS-1 문제 풀이/2323232.png",
+    "워게임  XSS-1 문제 풀이/1`121.png",
+    "워게임  XSS-1 문제 풀이/321.png",
+    "워게임  XSS-1 문제 풀이/242342.png",
+    "워게임  XSS-1 문제 풀이/app.py - Visual Studio Code 2025-11-26 오전 1_12_07.png",
+    "워게임  XSS-1 문제 풀이/121212121.png",
+    "워게임  XSS-1 문제 풀이/432423.png",
+    "워게임  XSS-1 문제 풀이/3232.png",
+    "워게임 phpreg 문제 풀이/phpreg.canvas",
+    "워게임  XSS-1 문제 풀이",
+    "워게임 phpreg 문제 풀이",
     "워게임 baby-linux 문제 풀이",
-    "워게임 dreamhack-tools-cyberchef  문제/2.png",
-    "워게임 dreamhack-tools-cyberchef  문제/1.png",
-    "워게임 dreamhack-tools-cyberchef  문제/2121.png",
     "워게임/무제.md",
     "무제.md",
-    "워게임 dreamhack-tools-cyberchef  문제/332.png",
     "2025-11-24.md",
     "무제.canvas",
-    "워게임",
+    "워게임 phpreg 문제 풀이",
     "워게임 dreamhack-tools-cyberchef  문제",
     "무제 1.canvas",
     "무제 1.base",

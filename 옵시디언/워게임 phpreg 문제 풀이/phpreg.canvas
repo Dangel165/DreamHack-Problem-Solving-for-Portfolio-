@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"f6dc65864712a207","type":"file","file":"워게임 phpreg 문제 풀이/phpreg _ 워게임 _ Dreamhack - Chrome 2025-11-24 오후 9_33_59.png","x":-680,"y":-240,"width":399,"height":146},
+		{"id":"3ec0203e5af2aef6","type":"file","file":"워게임 phpreg 문제 풀이/phpreg _ 워게임 _ Dreamhack - Chrome 2025-11-24 오후 9_34_10.png","x":-115,"y":-420,"width":667,"height":253},
+		{"id":"b6342aaa844032d8","type":"text","text":"1.문제 파일을 받고, 웹 서버로 접속합니다 웹사이트를 보니 우선, Nickname과 Password를 입력해야 할 것으로 보인다\n\n앞서, 다운받은 문제 파일에서 step2.php 파일에서 Nickname과 Password와 관련된 부분을 확인해 봅시다","x":94,"y":-94,"width":426,"height":194},
+		{"id":"b653741b553323f9","type":"text","text":"2.위의 코드를 보면 NickName과 PassWord가 노출되어 있다는 사실을 알 수 있다.\n\n```\nif ($name === \"dnyang0310\" && $pw === \"d4y0r50ng+1+13\")\n```","x":901,"y":320,"width":653,"height":142},
+		{"id":"bd225573088e377a","type":"text","text":"하지만, 위와 같이 직접 입력할 경우 필터링에 의해 nyang는 공백으로 대체될 것이고, password는 알파벳이 있으면 안 되므로 에러가 날 것이다.\n\n먼저, nyang가 지워져도 dnyang0310이 입력으로 들어가도록 우회를 해보자.\n\nNickName에는 dnynyangang0310를 입력하면 된다.\n\n다음으로, 알파벳을 입력하지 않지만, d4y0r50ng+1+13이 입력으로 들어가도록 하기 위해 정규표현식을 보자.\n\n**/\\d*\\@\\d {2,3}(31)+[^0-8\\\"]\\!/**  정규표현식이 d4y0r50ng로 바뀐다는 사실을 알 수 있다.\n\n이제 정규 표현식 **/\\d*\\@\\d{2,3}(31)+[^0-8\\\"]\\!/** 을 해석해 보자.\n\n\\d* : 숫자 0개 이상이다.\n\n\\@ : @이다.\n\n\\d {2,3} : 숫자 2개 이상 3개 이하이다.\n\n(31)+ : 31이 1개 이상이다.\n\n[^0-8\\\"] : 0-8, \"제외한 나머지이다.\n\n\\! :!이다.\n\npassword에는 **0@00319!**+1+13을 입력하면 된다.","x":686,"y":560,"width":1083,"height":538},
+		{"id":"6f7dfeb14ef01079","type":"text","text":"이렇게 입력하면 그러면, Step 2로 넘어갈 수 있다","x":2000,"y":802,"width":250,"height":60},
+		{"id":"30e08d833391158f","type":"file","file":"워게임 phpreg 문제 풀이/step2.php - Visual Studio Code 2025-11-25 오후 5_41_37.png","x":781,"y":-528,"width":894,"height":628},
+		{"id":"c174906f2f728368","type":"file","file":"워게임 phpreg 문제 풀이/phpreg _ 워게임 _ Dreamhack - Chrome 2025-11-24 오후 9_36_09.png","x":2040,"y":-435,"width":680,"height":442},
+		{"id":"e252fa92fdb716b8","type":"text","text":"3.원하는 output이 나오기 위해서는 cat../dream/flag.txt를 통해 플래그를 얻을 수 있지만, cmd 필터링을 보면 flag가 있으면 error가 난다는 사실을 알 수 있다.","x":2161,"y":120,"width":439,"height":128},
+		{"id":"f7201ea9de7cbdf9","type":"text","text":"```\ncat ../dream/fla*.txt\n```\n위와 같이 입력해 주면 다음 결과를 얻을 수 있다.","x":2804,"y":155,"width":356,"height":125},
+		{"id":"1330ba676477beb0","type":"file","file":"워게임 phpreg 문제 풀이/phpreg _ 워게임 _ Dreamhack - Chrome 2025-11-24 오후 9_36_15.png","x":2660,"y":440,"width":1439,"height":520}
+	],
+	"edges":[
+		{"id":"9d58a31258766dbd","fromNode":"f6dc65864712a207","fromSide":"right","toNode":"b6342aaa844032d8","toSide":"left"},
+		{"id":"516d9009dfd7a1b7","fromNode":"3ec0203e5af2aef6","fromSide":"bottom","toNode":"b6342aaa844032d8","toSide":"top"},
+		{"id":"190f1cc8dbf648bd","fromNode":"3ec0203e5af2aef6","fromSide":"right","toNode":"30e08d833391158f","toSide":"left"},
+		{"id":"70988d68d08fe034","fromNode":"30e08d833391158f","fromSide":"bottom","toNode":"b653741b553323f9","toSide":"top"},
+		{"id":"2803aa18143e45a1","fromNode":"b653741b553323f9","fromSide":"bottom","toNode":"bd225573088e377a","toSide":"top"},
+		{"id":"67ae89d082090b5e","fromNode":"bd225573088e377a","fromSide":"right","toNode":"6f7dfeb14ef01079","toSide":"left"},
+		{"id":"3028a4d9a8eb5e20","fromNode":"30e08d833391158f","fromSide":"right","toNode":"c174906f2f728368","toSide":"left"},
+		{"id":"40561d5e62b4d2fc","fromNode":"c174906f2f728368","fromSide":"bottom","toNode":"e252fa92fdb716b8","toSide":"top"},
+		{"id":"d60754c4ea736860","fromNode":"e252fa92fdb716b8","fromSide":"right","toNode":"f7201ea9de7cbdf9","toSide":"left"},
+		{"id":"32f8148a54fecfa3","fromNode":"f7201ea9de7cbdf9","fromSide":"bottom","toNode":"1330ba676477beb0","toSide":"top"}
+	]
+}
